@@ -1,0 +1,15 @@
+.counter__wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.counter__button {
+    font-size: 30px;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+.counter__text {
+    font-size: 30px;
+}
